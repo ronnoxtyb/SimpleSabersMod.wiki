@@ -1,4 +1,6 @@
-The first thing that you want to do is to find these materials. 
+The first step to becoming a Lightsaber Master is to get a diamond pickaxe. After that you need to go find yourself a crystal. After you do that you need to get Iron, Redstone, Diamonds, Glass, and your crystal. 
+
+Here is a material list:
      -2 Diamond
      -1 Redstone
      -2 Glass Blocks
