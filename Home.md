@@ -1,5 +1,6 @@
-Welcome to the SimpleSabersMod wiki!
+--------------------------------------------------------------------- SIMPLE SABERS MOD CREATED BY RONNOXTYB ----------------------------------------------
 
-This is where you can go for questions or maybe you just want to learn to make your own Lightsaber!
 
-If you want pictures just head over to the Pictures page for pictures of everything in the mod!
+Simple-Sabers is a mod that adds simple Lightsabers to the game. The lightsaber is a weapon from Star Wars. It is know to be the weapon of both Jedi and Sith. Ancient warriors that wielded the Lightsaber and the Force in combat. 
+
+To get started on your journey to becoming a Lightsaber master, you need to go to the page "Your First Lightsaber"
